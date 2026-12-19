@@ -1,0 +1,162 @@
+
+body {
+    background-color: #eef7ee;
+}
+
+.encabezado h1 {
+    color: white;
+    background-color: green;
+    text-align: center;
+}
+
+.resumen,
+.participantes {
+    padding: 20px 40px;
+}
+
+.resumen h2,
+.participantes h2 {
+    color: black;
+}
+
+.filtros {
+    max-width: 900px;
+    margin: 20px auto;
+    padding: 15px 40px;
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 10px;
+}
+
+.filtros select {
+    padding: 5px 8px;
+    font-size: 1rem;
+}
+
+.filtros button {
+    padding: 6px 14px;
+    font-size: 0.95rem;
+    background-color: green;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+.filtros button:hover {
+    background-color: #1b5e20;
+}
+
+#rango-activo {
+    width: 100%;
+    margin: 5px 0 0 0;
+    font-style: italic;
+    color: #333;
+}
+
+/* ---------- Gráfica ---------- */
+#graficas {
+    display: flex;
+    justify-content: center;
+}
+
+
+.participantes {
+    background-color: #c8e6c9;
+}
+
+.tarjeta-participante {
+    margin-bottom: 20px;
+    padding-bottom: 10px;
+    border-bottom: 1px solid #a5d6a7;
+}
+
+.tarjeta-participante h3 {
+    margin: 0 0 8px 0;
+    color: black;
+}
+
+.tarjeta-participante p {
+    margin: 4px 0;
+    color: black;
+}
+
+
+.acciones {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 10px;
+    margin-top: 10px;
+}
+
+.btn-validar,
+.btn-quitar {
+    padding: 5px 12px;
+    font-size: 0.9rem;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+.btn-validar {
+    background-color: green;
+}
+
+.btn-validar:hover {
+    background-color: #1b5e20;
+}
+
+.btn-quitar {
+    background-color: #c62828;
+}
+
+.btn-quitar:hover {
+    background-color: #8e0000;
+}
+
+.btn-validar:disabled,
+.btn-quitar:disabled {
+    opacity: 0.6;
+    cursor: default;
+}
+
+.etiqueta-validado {
+    font-size: 0.9rem;
+    color: #1b5e20;
+    font-weight: bold;
+}
+
+.eliminados {
+    padding: 20px 40px;
+    background-color: #f3e5e5;
+}
+
+.eliminados h2 {
+    color: black;
+}
+
+.tarjeta-eliminada {
+    margin-bottom: 20px;
+    padding-bottom: 10px;
+    border-bottom: 1px solid #d7b8b8;
+}
+
+.tarjeta-eliminada h3 {
+    margin: 0 0 8px 0;
+    color: black;
+}
+
+.tarjeta-eliminada p {
+    margin: 4px 0;
+    color: black;
+}
+
+.tarjeta-eliminada .motivo {
+    background-color: #fff;
+    border-left: 4px solid #c62828;
+    padding: 6px 10px;
+    margin-top: 8px;
+}

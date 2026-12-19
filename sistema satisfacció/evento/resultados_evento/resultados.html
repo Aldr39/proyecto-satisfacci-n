@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang='en'>
+<head>
+    <meta charset='utf-8'>
+    <meta name='viewport' content='width=device-width, initial-scale=1'>
+    <title>Resultados — Encuesta de evento</title>
+    <link rel='stylesheet' href='main.css'>
+    <link rel='stylesheet' href='resultados.css'>
+</head>
+<body>
+    <div class="encabezado">
+        <h1>Resultados de la encuesta de evaluación de evento</h1>
+    </div>
+    <br>
+
+    <div class="filtros">
+        <label for="filtro-anio">Año:</label>
+        <select id="filtro-anio">
+            <option value="todos">Todos</option>
+        </select>
+
+        <label for="filtro-mes">Mes:</label>
+        <select id="filtro-mes">
+            <option value="todos">Todos</option>
+            <option value="0">Enero</option>
+            <option value="1">Febrero</option>
+            <option value="2">Marzo</option>
+            <option value="3">Abril</option>
+            <option value="4">Mayo</option>
+            <option value="5">Junio</option>
+            <option value="6">Julio</option>
+            <option value="7">Agosto</option>
+            <option value="8">Septiembre</option>
+            <option value="9">Octubre</option>
+            <option value="10">Noviembre</option>
+            <option value="11">Diciembre</option>
+        </select>
+
+        <button type="button" id="btn-este-mes">Este mes</button>
+        <button type="button" id="btn-3-meses">Últimos 3 meses</button>
+        <button type="button" id="btn-este-anio">Este año</button>
+        <button type="button" id="btn-todos">Ver todo</button>
+
+        <p id="rango-activo"></p>
+    </div>
+
+    <br>
+
+    <div class="resumen">
+        <h2 id="titulo-resumen">Resumen</h2>
+        <div id="graficas"></div>
+    </div>
+
+    <br>
+
+    <div class="participantes">
+        <h2>Participantes</h2>
+        <div id="lista-participantes">Cargando...</div>
+    </div>
+
+    <br>
+
+    <div class="eliminados">
+        <h2>Registros quitados</h2>
+        <div id="lista-eliminados">Cargando...</div>
+    </div>
+
+    <script src='https://www.gstatic.com/firebasejs/9.23.0/firebase-app-compat.js'></script>
+    <script src='https://www.gstatic.com/firebasejs/9.23.0/firebase-firestore-compat.js'></script>
+    <script src='https://cdn.jsdelivr.net/npm/chart.js'></script>
+    <script src='https://cdn.jsdelivr.net/npm/pdf-lib@1.17.1/dist/pdf-lib.min.js'></script>
+    <script src='firebase-config.js'></script>
+    <script src='config-correo.js'></script>
+    <script src='pdf-validacion.js'></script>
+    <script src='resultados.js'></script>
+</body>
+</html>

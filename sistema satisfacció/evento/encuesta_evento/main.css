@@ -1,0 +1,20 @@
+body{
+    background-color: whitesmoke;
+}
+.encabezado{
+    font: arial;
+    width: auto;
+    text-align: center;
+    background-color: green;
+
+}
+.fechaYfolio{
+    font: arial;
+    padding: 60px, 40px;
+}
+.datos{
+    font: arial;
+}
+.cuerpo{
+    font: arial;
+}
