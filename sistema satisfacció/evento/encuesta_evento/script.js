@@ -1,7 +1,4 @@
 // script.js — Encuesta de evaluacion de evento
-// Agrega campos rellenables a .datos, Evento, Nivel Escolar, Fecha, Nombre y Correo,
-// y preguntas de opcion multiple mas una abierta a .cuerpo, con validacion
-// de campos obligatorios y envio a Firestore.
 
 document.addEventListener('DOMContentLoaded', function () {
     // ---------- Datos del evento / participante ----------
